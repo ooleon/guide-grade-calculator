@@ -1,0 +1,144 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+spring:
+  application:
+    name: grade-calculator-kotlin
+  
+  # PostgreSQL Configuration
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:localhost}:${POSTGRES_PORT:5432}/${POSTGRES_DB:gradecalculator}
+    username: ${POSTGRES_USER:postgres}
+    password: ${POSTGRES_PASSWORD:postgres}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+  
+  # JPA Configuration
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          lob:
+            non_contextual_creation: true
+        # PostGIS configuration
+        dialect: org.hibernate.spatial.dialect.postgis.PostgisDialect
+  
+  # Jackson JSON configuration
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    time-zone: UTC
+    default-property-inclusion: non_null
+
+# CORS Configuration
+cors:
+  allowed-origins: ${CORS_ORIGINS:http://localhost:3000}
+  allowed-methods: GET,POST,PUT,DELETE,OPTIONS,PATCH
+  allowed-headers: "*"
+  max-age: 3600
+  allow-credentials: true
+
+# Actuator Configuration (Health, Metrics)
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus,loggers,env
+      base-path: /actuator
+  endpoint:
+    health:
+      show-details: always
+      probes:
+        enabled: true
+    metrics:
+      enabled: true
+  metrics:
+    export:
+      # Prometheus
+      prometheus:
+        enabled: true
+      # Datadog
+      datadog:
+        enabled: ${DATADOG_ENABLED:false}
+        api-key: ${DATADOG_API_KEY:}
+        application-key: ${DATADOG_APP_KEY:}
+        step: 1m
+      # New Relic
+      newrelic:
+        enabled: ${NEW_RELIC_ENABLED:false}
+        api-key: ${NEW_RELIC_LICENSE_KEY:}
+        account-id: ${NEW_RELIC_ACCOUNT_ID:}
+        step: 1m
+    tags:
+      application: ${spring.application.name}
+      environment: ${ENVIRONMENT:development}
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true
+
+# Swagger/OpenAPI Configuration
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
+    operations-sorter: method
+    tags-sorter: alpha
+  show-actuator: true
+  default-produces-media-type: application/json
+  default-consumes-media-type: application/json
+
+# Application Info
+info:
+  app:
+    name: ${spring.application.name}
+    description: Grade Calculator with Geolocation
+    version: ${version:1.0.0}
+    encoding: ${project.build.sourceEncoding:UTF-8}
+    java:
+      version: ${java.version}
+
+# Logging Configuration
+logging:
+  level:
+    root: INFO
+    com.gradecalculator: DEBUG
+    org.springframework.web: INFO
+    org.hibernate: INFO
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+  config: classpath:log4j2.xml
+
+# Custom Application Properties
+application:
+  geolocation:
+    default-radius-km: 10.0
+    max-radius-km: 100.0
+  filters:
+    max-date-range-days: 365
+  
+  # Observability
+  tracing:
+    enabled: ${TRACING_ENABLED:true}
+    baggage-keys: user-id,request-id
+  
+  # Graylog
+  graylog:
+    enabled: ${GRAYLOG_ENABLED:false}
+    host: ${GRAYLOG_HOST:localhost}
+    port: ${GRAYLOG_PORT:12201}
