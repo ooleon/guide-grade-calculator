@@ -1,25 +1,26 @@
 # GUÍA DE INSTALACIÓN COMPLETA
 ## Grade Calculator App - Kotlin Edition
 
-## ⚠️ ESTADO DEL PROYECTO
+## ESTADO DEL PROYECTO
 
-Este ZIP contiene la **estructura base completa** del proyecto. Para hacerlo funcional, necesitas completar los archivos marcados abajo.
+estructura base del proyecto. **completa**  
+TODO archivos marcados abajo.
 
-### ✅ Archivos Incluidos (Completos):
-- ✅ README.md
-- ✅ build.gradle.kts
-- ✅ application.yml
-- ✅ log4j2.xml
-- ✅ docker-compose.yml
-- ✅ Domain Layer (Grade, Location, GradeFilter)
-- ✅ Application Layer (GradeService)
-- ✅ Excepciones de dominio
-- ✅ Puertos (interfaces)
-- ✅ Entidad JPA (GradeEntity)
-- ✅ Repositorio JPA (JpaGradeRepository)
-- ✅ Scripts SQL de inicialización
+### Archivos Incluidos (Completos):
+- README.md
+- build.gradle.kts
+- application.yml
+- log4j2.xml
+- docker-compose.yml
+- Domain Layer (Grade, Location, GradeFilter)
+- Application Layer (GradeService)
+- Excepciones de dominio
+- Puertos (interfaces)
+- Entidad JPA (GradeEntity)
+- Repositorio JPA (JpaGradeRepository)
+- Scripts SQL de inicialización
 
-### 📝 Archivos que DEBES CREAR:
+### Archivos que DEBES CREAR:
 
 #### 1. BACKEND - Infrastructure Layer
 
@@ -406,7 +407,7 @@ fun main(args: Array<String>) {
 }
 ```
 
-## 🚀 PASOS DE INSTALACIÓN
+## PASOS DE INSTALACIÓN
 
 ### 1. Requisitos Previos
 ```bash
@@ -439,7 +440,7 @@ curl http://localhost:8080/api/system/health
 curl http://localhost:8080/api/system/info
 ```
 
-## 📦 PRÓXIMOS PASOS
+## PRÓXIMOS PASOS
 
 1. Completa los archivos marcados arriba
 2. Crea el frontend React (ver siguiente documento)
