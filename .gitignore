@@ -1,2 +1,10 @@
 /frontend/package.json
 /.idea
+/backend/.gradle/
+/backend/.gradle/8.14/
+/backend/.gradle/8.14/expanded/
+/backend/.gradle/8.14/vcsMetadata/
+/backend/.gradle/kotlin/
+/backend/.gradle/kotlin/errors/
+/backend/build/
+/backend/build/reports/
