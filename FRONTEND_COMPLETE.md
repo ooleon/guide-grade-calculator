@@ -303,8 +303,8 @@ const AverageCalculator: React.FC = () => {
           <div className="grade-info">
             <p>
               {average.isPassing 
-                ? '🎉 Great job! This student is meeting the passing criteria.'
-                : '⚠️ This student needs improvement to reach the passing threshold (60%).'}
+                ? 'Great job! This student is meeting the passing criteria.'
+                : 'This student needs improvement to reach the passing threshold (60%).'}
             </p>
           </div>
         </div>
