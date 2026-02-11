@@ -1,4 +1,4 @@
-# 🚀 QUICKSTART GUIDE - Grade Calculator Kotlin
+# QUICKSTART GUIDE - Grade Calculator Kotlin
 
 ## 📦 Contenido del Proyecto
 
@@ -293,7 +293,7 @@ lsof -i :3000  # Si está ocupado, cambiar puerto
 - Abre DevTools del navegador y revisa la consola
 - Verifica la URL en `.env`: `REACT_APP_API_URL=http://localhost:8080/api`
 
-## 📚 Documentos de Referencia
+## Documentos de Referencia
 
 1. **INSTALLATION_GUIDE.md** - Instrucciones paso a paso con código completo
 2. **FRONTEND_COMPLETE.md** - Todo el código del frontend
@@ -301,7 +301,7 @@ lsof -i :3000  # Si está ocupado, cambiar puerto
 4. **REMAINING_FILES_PART1.md** - Mappers y adaptadores
 5. **FRONTEND_BASIC_FILES.md** - Archivos básicos de configuración
 
-## 🎓 Siguiente Nivel
+## Siguiente Nivel
 
 Una vez funcionando, puedes:
 1. Configurar monitoring completo (Grafana, Prometheus)
@@ -310,11 +310,9 @@ Una vez funcionando, puedes:
 4. Agregar más tests
 5. Dockerizar completamente la aplicación
 
-## ✉️ Soporte
+## Soporte
 
 Si encuentras problemas:
 1. Revisa los documentos .md incluidos
 2. Verifica los logs del backend y frontend
 3. Consulta la documentación de Swagger en `/swagger-ui.html`
-
-¡Feliz codificación! 🚀

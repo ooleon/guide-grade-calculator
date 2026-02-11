@@ -2,7 +2,7 @@
 
 Aplicación avanzada de calculadora de calificaciones con funcionalidades de geolocalización y observabilidad.
 
-## 🚀 Tecnologías
+## Tecnologías
 
 ### Backend
 - **Lenguaje**: Kotlin 1.9
@@ -31,29 +31,29 @@ Aplicación avanzada de calculadora de calificaciones con funcionalidades de geo
 ## ⭐ Funcionalidades
 
 ### Backend
-- ✅ CRUD completo de calificaciones
-- ✅ Geolocalización (latitud/longitud) con PostGIS
-- ✅ Filtros avanzados:
+- CRUD completo de calificaciones
+- Geolocalización (latitud/longitud) con PostGIS
+- Filtros avanzados:
   - Por ID (mantiene los datos)
   - Por categoría
   - Por rango de score (min-max)
   - Por rango de weight (min-max)
   - Por rango de fechas (createdAt, updatedAt)
-- ✅ Cálculo de promedios
-- ✅ API REST documentada con Swagger
-- ✅ Tests unitarios e integración
-- ✅ Logging estructurado
-- ✅ Métricas y observabilidad
+- Cálculo de promedios
+- API REST documentada con Swagger
+- Tests unitarios e integración
+- Logging estructurado
+- Métricas y observabilidad
 
 ### Frontend
-- ✅ Interfaz responsive
-- ✅ Filtros dinámicos
-- ✅ Mapa de geolocalización
-- ✅ Información de versión Java en footer
-- ✅ Manejo de desconexión del servidor
-- ✅ Tests de componentes
+- Interfaz responsive
+- Filtros dinámicos
+- Mapa de geolocalización
+- Información de versión Java en footer
+- Manejo de desconexión del servidor
+- Tests de componentes
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 grade-calculator-kotlin/
@@ -87,7 +87,7 @@ grade-calculator-kotlin/
 └── README.md
 ```
 
-## 🗄️ Base de Datos PostgreSQL
+## Base de Datos PostgreSQL
 
 ### Extensiones requeridas:
 - PostGIS (funciones geográficas)
@@ -136,7 +136,7 @@ CREATE INDEX idx_grades_location ON grades USING GIST(location);
 - `GET /swagger-ui.html` - Swagger UI
 - `GET /v3/api-docs` - OpenAPI JSON
 
-## 🧪 Testing
+## Testing
 
 ### Backend
 ```bash
@@ -187,7 +187,7 @@ npm run test:coverage
 - Business Metrics (calificaciones por categoría, promedios, etc.)
 - Error Rates & Logs
 
-## 🚀 Inicio Rápido
+## Inicio Rápido
 
 ### 1. Iniciar PostgreSQL
 ```bash
@@ -232,7 +232,7 @@ NEW_RELIC_LICENSE_KEY=your_key
 REACT_APP_API_URL=http://localhost:8080/api
 ```
 
-## 📝 Ejemplos de Uso
+## Ejemplos de Uso
 
 ### Crear calificación con geolocalización
 ```bash
@@ -268,7 +268,7 @@ curl "http://localhost:8080/api/grades/nearby?lat=-25.4284&lon=-49.2733&radius=1
 - Prometheus: http://localhost:9090
 - Graylog: http://localhost:9000
 
-## 🏗️ Arquitectura
+## Arquitectura
 
 La aplicación sigue **Arquitectura Hexagonal**:
 
@@ -290,7 +290,7 @@ La aplicación sigue **Arquitectura Hexagonal**:
                      └──────────────┘
 ```
 
-## 📚 Documentación Adicional
+## Documentación Adicional
 
 - [INSTALLATION.md](./INSTALLATION.md) - Guía de instalación detallada
 - [ARCHITECTURE.md](./ARCHITECTURE.md) - Documentación de arquitectura
@@ -298,14 +298,10 @@ La aplicación sigue **Arquitectura Hexagonal**:
 - [TESTING.md](./TESTING.md) - Guía de testing
 - [MONITORING.md](./MONITORING.md) - Configuración de observabilidad
 
-## 🤝 Contribución
+## Contribución
 
 1. Fork el proyecto
 2. Crea una rama: `git checkout -b feature/nueva-funcionalidad`
 3. Commit: `git commit -am 'Agrega nueva funcionalidad'`
 4. Push: `git push origin feature/nueva-funcionalidad`
 5. Pull Request
-
-## 📄 Licencia
-
-MIT License
