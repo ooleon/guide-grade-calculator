@@ -34,7 +34,7 @@ const GradeList: React.FC<GradeListProps> = ({ grades, onDelete, onEdit }) => {
   if (grades.length === 0) {
     return (
       <div className="no-grades">
-        <p>📚 No grades found. Add your first grade above!</p>
+        <p>No grades found. Add your first grade above!</p>
       </div>
     );
   }
